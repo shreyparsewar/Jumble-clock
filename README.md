@@ -4,8 +4,7 @@ An iOS home-screen widget: the current time sits on top of a pile of scattered, 
 
 Rebuilt from a design I saw on Instagram, traced 1:1 — every number's position, angle, size, and the faint graph-paper grid.
 
-<!-- Add a screenshot here: widget on the home screen, next to the reference. -->
-<!-- ![Jumble Clock on the home screen](screenshot.png) -->
+<img src="preview.png" alt="Jumble Clock widget" width="300">
 
 ## Install
 
